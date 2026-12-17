@@ -1,0 +1,16 @@
+{
+    "PLANET_ELEVATION": -35.79,
+    "STAR_COUNT": 21420,
+    "CITY_SEED": 714,
+    "TRAIN_STRIPE": "dd1034",
+    "LOFT_SECONDS": 6,
+    "LIGHT_POWER": {
+        "Bedroom": 1.0,
+        "Street": 1.0,
+        "Car": 1.0,
+        "Lounge": 1.0,
+        "Studio": 1.0
+    },
+    "SAMPLES": 64,
+    "PERCENTAGE": 100
+}

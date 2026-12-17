@@ -1,0 +1,17 @@
+# Generated projects and local renditions
+Loft-output/
+ready/
+preview/
+先看这里.txt
+frames/
+*.blend
+*.blend[0-9]*
+*.blend@
+*.mp4
+*.exr
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
